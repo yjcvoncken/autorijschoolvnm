@@ -14,6 +14,7 @@ logger = logging.getLogger(__name__)
 def home(request):
     return render(request, "school/home.html", {
         "packages": Package.objects.filter(active=True)[:3],
+        "trial": Package.objects.filter(active=True, name="Proefles").first(),
         "gallery": GalleryImage.objects.filter(active=True)[:4],
     })
 

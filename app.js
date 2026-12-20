@@ -15,9 +15,18 @@ const seed = {
     rate: "76%"
   },
   packages: [
-    { name: "Proefles", price: "€ 49", label: "Kennismaken", desc: "Ontdek hoe het is om bij VNM te lessen en ontvang direct persoonlijk advies.", features: ["60 minuten rijles", "Persoonlijk advies", "Geen verplichtingen"], featured: false },
-    { name: "Startpakket", price: "€ 699", label: "Meest gekozen", desc: "Een sterke start met voldoende lessen om jouw rijvaardigheid goed op te bouwen.", features: ["10 rijlessen van 60 min", "Persoonlijk lesplan", "Betalen in termijnen"], featured: true },
-    { name: "Compleetpakket", price: "Op aanvraag", label: "Alles geregeld", desc: "Van je eerste les tot het praktijkexamen: compleet en overzichtelijk.", features: ["Rijlessen op maat", "Tussentijdse toets", "Praktijkexamen"], featured: false }
+    {"name": "Pakket A", "price": "€ 1.075", "label": "Voordelig starten", "features": ["10 rijlessen", "Praktijkexamen inbegrepen"], "order": 1, "desc": "Een compact lespakket inclusief praktijkexamen."},
+    {"name": "Pakket B", "price": "€ 1.775", "label": "Meest gekozen", "features": ["20 rijlessen", "Praktijkexamen inbegrepen"], "featured": true, "order": 2, "desc": "Een compleet lespakket met extra tijd om je rijvaardigheid op te bouwen."},
+    {"name": "Pakket C", "price": "€ 2.475", "label": "Uitgebreid", "features": ["30 rijlessen", "Praktijkexamen inbegrepen"], "order": 3, "desc": "Uitgebreide begeleiding vanaf de eerste les tot aan het praktijkexamen."},
+    {"name": "Losse rijles", "price": "€ 70", "label": "Per rijles", "features": ["Eén losse rijles"], "order": 4, "desc": "Boek een losse rijles zonder lespakket."},
+    {"name": "Praktijkexamen", "price": "€ 350", "label": "Examen", "features": ["Praktijkexamen"], "order": 5, "desc": "Aanvraag en begeleiding bij het reguliere praktijkexamen."},
+    {"name": "Faalangstexamen", "price": "€ 350", "label": "Extra begeleiding", "features": ["Faalangstexamen"], "order": 6, "desc": "Een praktijkexamen met extra tijd en aandacht voor examenspanning."},
+    {"name": "BNOR-examen", "price": "€ 375", "label": "Nader onderzoek", "features": ["BNOR-examen"], "order": 7, "desc": "Begeleiding en aanvraag van een BNOR-examen."},
+    {"name": "Tussentijdse toets", "price": "€ 350", "label": "Voorbereiding", "features": ["Tussentijdse toets"], "order": 8, "desc": "Ervaar alvast hoe een praktijkexamen verloopt en ontvang gericht advies."},
+    {"name": "Proefles", "price": "€ 75", "label": "Kennismaking", "features": ["Proefles", "Persoonlijk advies"], "order": 9, "desc": "Maak kennis met de instructeur en krijg advies over je lespakket."},
+    {"name": "Compleet Max", "price": "€ 129,95", "label": "Theorie", "features": ["Dagcursus", "Volledige online videocursus", "Oefenvragen", "E-book", "40 oefenexamens"], "order": 10, "desc": "Bereid je voor op je theorie-examen met een dagcursus en online oefenmateriaal."},
+    {"name": "Compleet Plus", "price": "€ 119,95", "label": "Theorie", "features": ["Dagcursus", "Volledige online videocursus", "Oefenvragen", "E-book", "3 oefenexamens"], "order": 11, "desc": "Bereid je voor op je theorie-examen met een dagcursus en online oefenmateriaal."},
+    {"name": "Compleet", "price": "€ 99,95", "label": "Theorie", "features": ["Dagcursus", "Samenvattingsvideo’s", "Oefenvragen", "E-book", "3 oefenexamens"], "order": 12, "desc": "Bereid je voor op je theorie-examen met een dagcursus en online oefenmateriaal."}
   ],
   gallery: ["assets/hero.jpeg", "assets/car-sign.jpeg", "assets/business-card.jpeg", "assets/instructor.jpeg"]
 };

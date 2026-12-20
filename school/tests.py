@@ -11,9 +11,8 @@ class PublicWebsiteTests(TestCase):
     @classmethod
     def setUpTestData(cls):
         SiteSettings.objects.create()
-        Package.objects.create(
-            name="Proefles", price="€ 49", description="Kennismaken",
-            features="60 minuten rijles\nPersoonlijk advies",
+        Package.objects.update_or_create(
+            name="Proefles", defaults={"price": "€ 75"},
         )
 
     def test_public_pages_load(self):
