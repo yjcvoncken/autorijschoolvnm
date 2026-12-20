@@ -26,7 +26,8 @@ const seed = {
     {"name": "Proefles", "price": "€ 75", "label": "Kennismaking", "features": ["Proefles", "Persoonlijk advies"], "order": 9, "desc": "Maak kennis met de instructeur en krijg advies over je lespakket."},
     {"name": "Compleet Max", "price": "€ 129,95", "label": "Theorie", "features": ["Dagcursus", "Volledige online videocursus", "Oefenvragen", "E-book", "40 oefenexamens"], "order": 10, "desc": "Bereid je voor op je theorie-examen met een dagcursus en online oefenmateriaal."},
     {"name": "Compleet Plus", "price": "€ 119,95", "label": "Theorie", "features": ["Dagcursus", "Volledige online videocursus", "Oefenvragen", "E-book", "3 oefenexamens"], "order": 11, "desc": "Bereid je voor op je theorie-examen met een dagcursus en online oefenmateriaal."},
-    {"name": "Compleet", "price": "€ 99,95", "label": "Theorie", "features": ["Dagcursus", "Samenvattingsvideo’s", "Oefenvragen", "E-book", "3 oefenexamens"], "order": 12, "desc": "Bereid je voor op je theorie-examen met een dagcursus en online oefenmateriaal."}
+    {"name": "Compleet", "price": "€ 99,95", "label": "Theorie", "features": ["Dagcursus", "Samenvattingsvideo’s", "Oefenvragen", "E-book", "3 oefenexamens"], "order": 12, "desc": "Bereid je voor op je theorie-examen met een dagcursus en online oefenmateriaal."},
+    {"name": "Online cursus 6 weken", "price": "€ 59,95", "label": "Theorie", "features": ["Volledige online videocursus", "Oefenvragen", "E-book", "20 oefenexamens"], "order": 13, "desc": "Bereid je in zes weken online en in je eigen tempo voor op je theorie-examen."}
   ],
   gallery: ["assets/hero.jpeg", "assets/car-sign.jpeg", "assets/business-card.jpeg", "assets/instructor.jpeg"]
 };

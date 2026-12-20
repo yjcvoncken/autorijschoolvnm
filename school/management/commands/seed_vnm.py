@@ -20,6 +20,7 @@ class Command(BaseCommand):
             {"name": "Compleet Max", "price": "€ 129,95", "label": "Theorie", "description": "Bereid je voor op je theorie-examen met een dagcursus en online oefenmateriaal.", "features": "Dagcursus\nVolledige online videocursus\nOefenvragen\nE-book\n40 oefenexamens", "order": 10},
             {"name": "Compleet Plus", "price": "€ 119,95", "label": "Theorie", "description": "Bereid je voor op je theorie-examen met een dagcursus en online oefenmateriaal.", "features": "Dagcursus\nVolledige online videocursus\nOefenvragen\nE-book\n3 oefenexamens", "order": 11},
             {"name": "Compleet", "price": "€ 99,95", "label": "Theorie", "description": "Bereid je voor op je theorie-examen met een dagcursus en online oefenmateriaal.", "features": "Dagcursus\nSamenvattingsvideo’s\nOefenvragen\nE-book\n3 oefenexamens", "order": 12},
+            {"name": "Online cursus 6 weken", "price": "€ 59,95", "label": "Theorie", "description": "Bereid je in zes weken online en in je eigen tempo voor op je theorie-examen.", "features": "Volledige online videocursus\nOefenvragen\nE-book\n20 oefenexamens", "order": 13},
         ]
         package_names = [package["name"] for package in packages]
         Package.objects.exclude(name__in=package_names).delete()
